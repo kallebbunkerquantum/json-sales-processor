@@ -1,0 +1,5 @@
+[
+    {"cliente": "João", "valor": 150.0, "status": "pago"},
+    {"cliente": "Maria", "valor": 300.0, "status": "cancelado"},
+    {"cliente": "Pedro", "valor": 450.0, "status": "pago"}
+]
